@@ -529,3 +529,12 @@ b,strong{font-weight:600}
 
 /* reviews are back, between the trust intro and the stats/platform cards */
 .rv-trust{margin-bottom:16px}
+
+/* 4th website: full-width landscape card on 3-column desktops */
+@media(min-width:1080px){
+.proj-wide{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.proj-wide .proj-shot{flex:0 0 58%;margin:14px 0 14px 14px;aspect-ratio:16/10}
+.proj-wide .proj-body{padding:30px 30px 24px;justify-content:center}
+.proj-wide .proj-body h3{font-size:28px}
+.proj-wide .proj-feats{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+}
